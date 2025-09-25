@@ -10,6 +10,8 @@ services.GetChildren().forEach((module : Instance, index : number) => {
 
     require(module)
     warn(`server.${module.Name}.loaded`)
+
+    
 })
 
 KnitServer.Start().andThen(() => {
